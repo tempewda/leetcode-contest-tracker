@@ -1,5 +1,38 @@
 [
   {
+    "contest": "Weekly Contest 528",
+    "problems": [
+      {
+        "id": 4111,
+        "title": "Count Consistent Subarrays I",
+        "slug": "count-consistent-subarrays-i",
+        "rating": 1417,
+        "index": "Q1"
+      },
+      {
+        "id": 4112,
+        "title": "Maximize Score After Zeroing Subtrees",
+        "slug": "maximize-score-after-zeroing-subtrees",
+        "rating": 1707,
+        "index": "Q2"
+      },
+      {
+        "id": 4113,
+        "title": "Game of Divisible Sums",
+        "slug": "game-of-divisible-sums",
+        "rating": 1791,
+        "index": "Q3"
+      },
+      {
+        "id": 4114,
+        "title": "Count Consistent Subarrays II",
+        "slug": "count-consistent-subarrays-ii",
+        "rating": 2124,
+        "index": "Q4"
+      }
+    ]
+  },
+  {
     "contest": "Weekly Contest 527",
     "problems": [
       {
