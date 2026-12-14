@@ -1,5 +1,71 @@
 [
   {
+    "contest": "Weekly Contest 531",
+    "problems": [
+      {
+        "id": 4134,
+        "title": "K-Step Array Simulation",
+        "slug": "k-step-array-simulation",
+        "rating": 1298,
+        "index": "Q1"
+      },
+      {
+        "id": 4135,
+        "title": "Minimum Steps to Target Cell",
+        "slug": "minimum-steps-to-target-cell",
+        "rating": 1619,
+        "index": "Q2"
+      },
+      {
+        "id": 4136,
+        "title": "Minimum Operations to Make Array Palindromic",
+        "slug": "minimum-operations-to-make-array-palindromic",
+        "rating": 1762,
+        "index": "Q3"
+      },
+      {
+        "id": 4137,
+        "title": "Sort Array Using Prefix Reversals II",
+        "slug": "sort-array-using-prefix-reversals-ii",
+        "rating": 2103,
+        "index": "Q4"
+      }
+    ]
+  },
+  {
+    "contest": "Biweekly Contest 197",
+    "problems": [
+      {
+        "id": 4130,
+        "title": "Time Needed to Receive Candy",
+        "slug": "time-needed-to-receive-candy",
+        "rating": 1409,
+        "index": "Q1"
+      },
+      {
+        "id": 4131,
+        "title": "Decrypt the Message",
+        "slug": "decrypt-the-message",
+        "rating": 1483,
+        "index": "Q2"
+      },
+      {
+        "id": 4132,
+        "title": "Valid Prefix Sum Rearrangement",
+        "slug": "valid-prefix-sum-rearrangement",
+        "rating": 1866,
+        "index": "Q3"
+      },
+      {
+        "id": 4133,
+        "title": "Longest Mirror Subsequence",
+        "slug": "longest-mirror-subsequence",
+        "rating": 2118,
+        "index": "Q4"
+      }
+    ]
+  },
+  {
     "contest": "Weekly Contest 530",
     "problems": [
       {
